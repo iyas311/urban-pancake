@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caudex&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=AR+One+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
+
+.agm-smart-manufacturing-mobile-section {
+    display: none; /* hide on desktop */
+    padding: 20px;
+    text-align: center;
+    font-family: 'Caveat', cursive;
+}
+
+/* === Heading (Try-Now style) === */
+.agm-smart-manufacturing-head-mobile h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.3;
+    display: inline-block;
+    margin: 0 auto 15px auto;
+    color: #E8635E; /* Smarter & Starts Here same color as desktop */
+}
+
+/* Logo above heading */
+.flash-img-sm-mob {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: auto;
+}
+
+/* Brush background for "Manufacturing" */
+.sm-brush-bg-mob {
+    display: inline-block;
+    background: url('/mobile_view_agm_website_smart_manufacturing_block/static/src/img/bg-merge.png') no-repeat center center;
+    background-size: contain;
+    padding: 5px 12px;
+    font-family: 'Caudex', serif;
+    font-weight: bold;
+    color: #000; /* Manufacturing stays black */
+    margin: 0 3px;
+}
+
+/* Body Text */
+.agm-sm-body-mobile {
+    font-family: 'AR One Sans', sans-serif;
+    margin-top: 15px;
+}
+
+.agm-sm-line-mobile {
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.agm-sm-subline-mobile {
+    font-size: 0.85rem;
+    margin: 0;
+    color: #000;
+}
+
+/* Image */
+.agm-sm-image-container-mobile {
+    margin-top: 25px;
+}
+
+.agm-sm-image-mobile {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Mobile-only block */
+@media (max-width: 900px) {
+    .agm-smart-manufacturing-mobile-section {
+        display: block;
+    }
+}
+
+/* Extra small screens tweaks */
+@media (max-width: 360px) {
+    .agm-smart-manufacturing-head-mobile h2 {
+        font-size: 30px;
+    }
+
+    .sm-brush-bg-mob {
+        padding: 4px 10px;
+        background-size: 90%;
+    }
+
+    .flash-img-sm-mob {
+        width: 30px;
+        top: -20px;
+    }
+}

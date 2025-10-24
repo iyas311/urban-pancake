@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
+
+.try_now_main_sec_mob {
+    display: none;
+}
+
+@media (max-width: 900px){
+    .try_now_main_sec_mob{
+        display: block;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+        font-family: 'Caveat', cursive;
+        font-size: 56px;
+        font-weight: bold;
+        position:relative;
+        color: black;
+    }
+
+    .flash-img-mob {
+        position: relative;
+        top: -40px;
+        left: 30px;
+        width: 50px;
+        height: auto;
+    }
+
+    .try-now-mobile-head-mob h2 {
+        font-family: 'Caveat', cursive;
+        font-size: 56px;
+        font-weight: bold;
+        margin-top: 0;
+        margin-bottom: 0;
+        line-height: 50px;
+    }
+
+    .try-now-mobile-head-mob{
+         margin-top: 50px;
+    }
+
+    .try-now-brush-bg-mob{
+        position: relative;
+        display: inline-block;
+        background: url('/mobile_view_agm_website_manufacturing_try_now_block/static/src/img/bg-merge.png') no-repeat center center;
+        background-size: 80%;
+        padding: 10px 20px;
+    }
+
+    .move-clicks-mob{
+        margin-left: 50px;
+    }
+
+    .move-exp-mob{
+        margin-right: 50px;
+    }
+
+    .flash-img-two-mob{
+        width: 30px;
+        height: auto;
+        position: relative;
+        left: -15px;
+
+    }
+
+    .try-now-mobile-arrow-img-mob img{
+        position: relative;
+        top: 3px;
+        left: -20px;
+        width: 50px;
+        height: auto;
+    }
+
+    .try-now-mobile-btn-div-mob{
+        height: 5rem;
+        display: grid;
+        place-items: center;
+    }
+
+
+    .try-now-mobile-btnn-mob {
+        font-family: 'Caveat Brush', cursive;
+        background-color: rgba(232, 99, 94, 1);
+        border: none;
+        color: white;
+        padding: 12px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        font-size: 20px;
+        margin: 4px 2px;
+        cursor: pointer;
+        gap: 10px;
+        font-weight: 500;
+        border-radius: 5px;
+        position: relative;
+    }
+
+    .try-now-mobile-btnn-mob:hover {
+        background-color: rgba(200, 80, 75, 1);
+        color: white;
+    }
+
+    .try-now-mobile-btnn-mob img {
+        height: 20px;
+        width: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+    }
+
+    }
+
+    @media (max-width: 355px) {
+    .try-now-mobile-head-mob {
+        font-size: 40px;
+    }
+
+
+}

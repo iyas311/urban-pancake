@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caudex&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=AR+One+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
+
+.agm-smart-manufacturing-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 60px;
+    background-color: #fff;
+}
+
+/* === Feature Heading Style (Copied from Try Now Block) === */
+.feature h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 56px;
+    color: #E8635E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.exp-logo {
+    height: 40px;
+    width: auto;
+    position: relative;
+    top: -10px;
+}
+
+.odoo-brush {
+    background: none !important;
+    padding: 0 6px; /* small horizontal padding to avoid cut edges */
+    display: inline-block;
+    font-family: 'Caudex', serif;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #000;
+}
+
+
+.two-bg {
+    color: #000;
+    font-family: 'Caudex', serif;
+    font-weight: bold;
+}
+
+/* === Body Text === */
+.agm-sm-body {
+    font-family: 'AR One Sans', sans-serif;
+    color: #1CID26;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.agm-sm-line {
+    font-weight: 500;
+    margin: 0 0 10px 0;
+}
+
+.agm-sm-subline {
+    color: #000000;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* === Image Section === */
+.agm-sm-image-container {
+    margin-top: 40px;
+}
+
+.agm-sm-image {
+    width: 940px;
+    height: auto;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}

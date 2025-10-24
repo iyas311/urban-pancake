@@ -1,0 +1,31 @@
+<odoo>
+    <data>
+
+        <!-- MAIN MENU -->
+        <menuitem id="hospital_menu"
+                  name="Hospital Management"
+                  web_icon="hospital_management,static/description/icon.png"
+                  sequence="1"/>
+
+        <!-- SUBMENU -->
+        <menuitem id="hospital_data_menu"
+                  name="Hospitals"
+                  parent="hospital_menu"
+                  action="action_hospital_data"
+                  sequence="1"/>
+
+        <!-- CONFIGURATION -->
+        <menuitem id="hospital_config_menu"
+                  name="Configuration"
+                  parent="hospital_menu"
+                  sequence="20"/>
+
+        <!--  Locations -->
+        <menuitem id="hospital_location_menu"
+                  name="Locations"
+                  parent="hospital_config_menu"
+                  action="action_hospital_location"
+                  sequence="1"/>
+
+    </data>
+</odoo>

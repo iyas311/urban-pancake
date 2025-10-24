@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
+
+.try_now_main_sec_mob {
+    display: none;
+}
+
+/* --------------------------- */
+/* Mobile View Styles */
+/* --------------------------- */
+@media (max-width: 900px) {
+
+    .try_now_main_sec_mob {
+        display: block;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+        font-family: 'Caveat', cursive;
+        color: black;
+        position: relative;
+    }
+
+    .try-now-mobile-head-mob {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .try-now-mobile-head-mob h2 {
+        font-family: 'Caveat', cursive;
+        font-size: 54px;
+        font-weight: bold;
+        margin: 0;
+        line-height: 1.2;
+        text-align: center;
+        display: inline-block;
+        white-space: nowrap; /* ✅ keeps ERP in same line */
+        word-spacing: 6px;   /* ✅ reduces excessive gaps */
+    }
+
+    /* Remove margin pushing sides */
+    .move-exp-mob,
+    .move-clicks-mob {
+        margin: 0 !important;
+        display: inline-block;
+        padding: 0;
+    }
+
+    /* ERP highlight */
+    .try-now-brush-bg-mob {
+        position: relative;
+        display: inline-block;
+        background: url('/mobile_view_agm_website_manufacturing_try_now_block/static/src/img/bg-merge.png') no-repeat center center;
+        background-size: contain;
+        padding: 8px 20px;
+        vertical-align: middle;
+        white-space: nowrap;
+    }
+
+    .flash-img-mob {
+        position: absolute;
+        top: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 45px;
+        height: auto;
+    }
+
+    .flash-img-two-mob {
+        width: 30px;
+        height: auto;
+        position: relative;
+        left: -10px;
+    }
+
+    .try-now-mobile-arrow-img-mob img {
+        position: relative;
+        top: 3px;
+        left: 0;
+        width: 50px;
+        height: auto;
+    }
+
+    .try-now-mobile-btn-div-mob {
+        height: 5rem;
+        display: grid;
+        place-items: center;
+    }
+
+    .try-now-mobile-btnn-mob {
+        font-family: 'Caveat Brush', cursive;
+        background-color: rgba(232, 99, 94, 1);
+        border: none;
+        color: white;
+        padding: 12px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        font-size: 20px;
+        margin: 4px 2px;
+        cursor: pointer;
+        gap: 10px;
+        font-weight: 500;
+        border-radius: 5px;
+        position: relative;
+        transition: background-color 0.3s ease;
+    }
+
+    .try-now-mobile-btnn-mob:hover {
+        background-color: rgba(200, 80, 75, 1);
+        color: white;
+    }
+
+    .try-now-mobile-btnn-mob img {
+        height: 20px;
+        width: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+    }
+}
+
+/* --------------------------- */
+/* Extra small screen handling */
+/* --------------------------- */
+@media (max-width: 355px) {
+    .try-now-mobile-head-mob h2 {
+        font-size: 40px;
+        line-height: 1.2;
+        white-space: normal; /* allow wrapping on very small screens */
+    }
+
+    .try-now-brush-bg-mob {
+        padding: 6px 14px;
+        background-size: 90%;
+    }
+}

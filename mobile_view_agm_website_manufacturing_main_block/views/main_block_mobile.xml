@@ -1,0 +1,44 @@
+<odoo>
+    <template id="main_block_manufacturing_mobile_view_snippet"
+              name="Mobile agm manufacturing website homepage">
+        <!--this section holds all contents of main block-->
+        <section class="main-view">
+            <div class="mbmv-content-wrapper">
+                <!--first line-->
+                <h1 style="padding-left: 13px; padding-right: 20px;">
+                    <span class="main-view-heading"><img
+                            src="/mobile_view_agm_website_manufacturing_main_block/static/src/img/Group_2x.png"
+                            alt="Icon"/> Manufacturing ERP Software
+                    </span><br/>
+                </h1>
+
+                <!--second sub-heading-->
+                <h2 style="margin-left: 25px; margin-right: 25px;">
+                    <span class="sub-heading">
+                        Your All-in-One Production
+                        <br/>
+                        <span class="business-bg">Powerhouse</span>
+                    </span>
+                </h2>
+
+                <!--button container-->
+                <div class="cta-buttons">
+                    <a href="/try-odoo" class="cta-button try-now">Try Now – It’s Free
+                        <img src="/mobile_view_agm_website_manufacturing_main_block/static/src/img/buttonarrow.svg"
+                             alt="Vector"/>
+                    </a>
+                    <a href="/consultation" class="cta-button schedule-demo">Request a Demo
+                        <img src="/mobile_view_agm_website_manufacturing_main_block/static/src/img/call.svg"
+                             alt="Telephone"/>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="external_snippets" inherit_id="website.snippets" priority="8">
+        <xpath expr="//div[@id='snippet_structure']//t[@t-snippet][last()]" position="after">
+            <t t-snippet="mobile_view_agm_website_manufacturing_main_block.main_block_manufacturing_mobile_view_snippet"/>
+        </xpath>
+    </template>
+</odoo>

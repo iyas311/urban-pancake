@@ -1,0 +1,40 @@
+<odoo>
+    <template id="manufacture_trynow_block" name="desktop agm Manufacturing website Try Now block">
+        <section class="try-now">
+            <div class="trynow-block">
+                <!--                <div class="try-now-heading">-->
+                <!--                    <div class="feature-img">-->
+                <!--                        <img class="logo" src="/agm_website_manufacturing_trynow_block/static/src/img/Group2.png" alt="Logo2"/>-->
+                <!--                    </div>-->
+                <!--                    <p>Why lots of Apps?-->
+                <!--                        <img src="/agm_website_manufacturing_trynow_block/static/src/img/Group1.png" alt="Logo"/>-->
+                <!--                    </p>-->
+                <!--                </div>-->
+                <div class="feature">
+
+                    <h2>
+                        <img class="exp-logo" src="/agm_website_manufacturing_trynow_block/static/src/img/Group2.png" alt="Logo2"/>
+                        Try
+                        <span class="odoo-brush odoo-star">Manufacturing</span>
+                        ERP<span class="two-bg">Software</span> Demo
+                    </h2>
+                    <!--                    <img src="/agm_website_manufacturing_trynow_block/static/src/img/Vector.png" alt="Star"/>-->
+                </div>
+                <div class="arrow-img">
+                    <img src="/agm_website_manufacturing_trynow_block/static/src/img/Group3.png" alt="Star"/>
+                </div>
+                <div class="btn-div">
+                    <a href="/try-odoo" class="btnn">Try Now It's Free
+                        <img src="/agm_website_manufacturing_trynow_block/static/src/img/Vector_arr.png" alt="Arrow"/>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </template>
+    <template id="external_snippets" inherit_id="website.snippets" priority="8">
+        <xpath expr="//div[@id='snippet_structure']//t[@t-snippet][last()]" position="after">
+            <t t-snippet="agm_website_manufacturing_trynow_block.manufacture_trynow_block"/>
+        </xpath>
+    </template>
+</odoo>

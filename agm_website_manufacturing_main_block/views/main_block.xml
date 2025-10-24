@@ -1,0 +1,52 @@
+<odoo>
+    <template id="main_block" name="Desktop AGM Manufacturing Homepage">
+        <section class="agm-main-block-section">
+            <div class="agm-main-block-first-line" style="display:flex; flex-direction:column;">
+                <h1 class="agm-main-block-main-heading">
+                    <img src="/agm_website_manufacturing_main_block/static/src/img/Group_1.png" alt="Icon"/>
+                    Manufacturing ERP Software
+                    <br/>
+                </h1>
+                <h2>
+                    <span class="agm-mb-second-line">
+                        Your All-in-One Production
+<!--                        <span class="highlighted-text">Unify</span>-->
+<!--                        &amp; Grow-->
+                        <br/>
+                         <span class="main-block-business-bg">Powerhouse</span>
+                    </span>
+                </h2>
+            </div>
+
+            <div class="agm-main-block-three-lines">
+                <p>Streamline your operations, optimize inventory,
+                    and gain total control over your production process with Odoo's integrated,
+                    user-friendly ERP for manufacturing.
+                </p>
+<!--                <p>Streamline your business with-->
+<!--                    <a href="/odoo-crm">CRM</a>, Sales,-->
+<!--                    <a href="/inventory">Inventory</a>, POS,-->
+<!--                    <a href="https://www.agmglobal.co/financial-operations" target="_blank">Accounts</a> &amp; more.-->
+<!--                </p>-->
+            </div>
+
+            <div class="main-b-two-buttons">
+                <a href="/try-odoo" class="main-b-trynow-btn">
+                    Try Now-Its Free
+                    <img class="arrow-image" src="/agm_website_manufacturing_main_block/static/src/img/buttonarrow.svg" alt="Arrow Icon"/>
+                </a>
+                <a href="/consultation" class="schedule-btn">
+                    Request a Free Demo
+                    <img class="phone-img" src="/agm_website_manufacturing_main_block/static/src/img/call.svg" alt="Phone Icon"/>
+                </a>
+            </div>
+        </section>
+    </template>
+
+    <!-- register snippet -->
+    <template id="external_snippets" inherit_id="website.snippets" priority="8">
+        <xpath expr="//div[@id='snippet_structure']//t[@t-snippet][last()]" position="after">
+            <t t-snippet="agm_website_manufacturing_main_block.main_block"/>
+        </xpath>
+    </template>
+</odoo>

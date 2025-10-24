@@ -1,0 +1,43 @@
+<odoo>
+    <template id="try_now_mobile_snippet" name="Mobile agm website homepage Experience Odoo Software in just two click">
+
+        <!--try now main section-->
+        <section class="try_now_main_sec_mob">
+
+            <!--the main heading-->
+            <div class="try-now-mobile-head-mob">
+                <h2 class="move-exp-mob">
+                    <img class="flash-img-mob" src="/mobile_view_agm_website_manufacturing_try_now_block/static/src/img/Group2.png"
+                         alt="Logo"/>
+                   Try Manufacturing
+                    <span class="try-now-brush-bg-mob">ERP</span>Software
+                    <span class="move-clicks-mob">Demo
+                        <img class="flash-img-two-mob"
+                             src="/mobile_view_agm_website_manufacturing_try_now_block/static/src/img/Group1.png" alt="Logo"/>
+                    </span>
+                </h2>
+            </div>
+
+
+            <!--the arrow image-->
+            <div class="try-now-mobile-arrow-img-mob">
+                <img class="flash-img-mob" src="/mobile_view_agm_website_manufacturing_try_now_block/static/src/img/Vector-arrow.png"
+                     alt="Logo"/>
+            </div>
+
+            <!-- button -->
+            <div class="try-now-mobile-btn-div-mob">
+                <a href="/try-odoo" class="try-now-mobile-btnn-mob">Try Now It's Free
+                    <img src="/mobile_view_agm_website_manufacturing_try_now_block/static/src/img/Vector_arr.png" alt="Arrow"/>
+                </a>
+            </div>
+        </section>
+    </template>
+
+    <template id="external_snippets" inherit_id="website.snippets" priority="8">
+        <xpath expr="//div[@id='snippet_structure']//t[@t-snippet][last()]" position="after">
+            <t t-snippet="mobile_view_agm_website_manufacturing_try_now_block.try_now_mobile_snippet"/>
+        </xpath>
+    </template>
+    
+</odoo>

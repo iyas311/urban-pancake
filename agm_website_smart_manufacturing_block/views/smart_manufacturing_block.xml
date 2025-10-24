@@ -1,0 +1,36 @@
+<odoo>
+    <template id="smart_manufacturing_block" name="Desktop AGM Smart Manufacturing Block">
+        <section class="agm-smart-manufacturing-section">
+            <div class="feature">
+                <h2>
+                    <img class="exp-logo" src="/agm_website_smart_manufacturing_block/static/src/img/Group2.png" alt="Logo2"/>
+                    Smarter
+                    <span class="odoo-star odoo-brush">Manufacturing</span>
+                    Starts Here
+                </h2>
+            </div>
+
+            <div class="agm-sm-body">
+                <p class="agm-sm-line">
+                    MRP + MES + PLM + Quality Control + Shop Floor + Maintenance
+                </p>
+                <p class="agm-sm-subline">
+                    A single application meets all your needs; fast and easy to use.
+                </p>
+            </div>
+
+            <div class="agm-sm-image-container">
+                <img src="/agm_website_smart_manufacturing_block/static/src/img/smart_manufacturing_image.png"
+                     alt="Smart Manufacturing Illustration"
+                     class="agm-sm-image"/>
+            </div>
+        </section>
+    </template>
+
+    <!-- Register snippet -->
+    <template id="external_snippets" inherit_id="website.snippets" priority="8">
+        <xpath expr="//div[@id='snippet_structure']//t[@t-snippet][last()]" position="after">
+            <t t-snippet="agm_website_smart_manufacturing_block.smart_manufacturing_block"/>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,45 @@
+<odoo>
+    <template id="smart_manufacturing_mobile_block" name="Mobile AGM Smart Manufacturing Block">
+
+        <section class="agm-smart-manufacturing-mobile-section">
+
+            <!-- Feature Heading (Try-Now style) -->
+            <div class="agm-smart-manufacturing-head-mobile">
+                <h2 class="move-sm-manufacturing-mob">
+                    <img class="flash-img-sm-mob"
+                         src="/mobile_view_agm_website_smart_manufacturing_block/static/src/img/Group2.png"
+                         alt="Logo"/>
+                    Smarter
+                    <span class="sm-brush-bg-mob">Manufacturing</span>
+                    <br/>
+                    Starts Here
+                </h2>
+            </div>
+
+            <!-- Body Text -->
+            <div class="agm-sm-body-mobile">
+                <p class="agm-sm-line-mobile">
+                    MRP + MES + PLM + Quality Control + Shop Floor + Maintenance
+                </p>
+                <p class="agm-sm-subline-mobile">
+                    A single application meets all your needs; fast and easy to use.
+                </p>
+            </div>
+
+            <!-- Image -->
+            <div class="agm-sm-image-container-mobile">
+                <img src="/mobile_view_agm_website_smart_manufacturing_block/static/src/img/smart_manufacturing_image.png"
+                     alt="Smart Manufacturing Illustration"
+                     class="agm-sm-image-mobile"/>
+            </div>
+
+        </section>
+    </template>
+
+    <!-- Register snippet -->
+    <template id="external_snippets" inherit_id="website.snippets" priority="8">
+        <xpath expr="//div[@id='snippet_structure']//t[@t-snippet][last()]" position="after">
+            <t t-snippet="mobile_view_agm_website_smart_manufacturing_block.smart_manufacturing_mobile_block"/>
+        </xpath>
+    </template>
+</odoo>

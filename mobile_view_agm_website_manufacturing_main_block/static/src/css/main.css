@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+
+
+ .main-view {
+    display: none;
+ }
+
+ @media (max-width: 890px){
+    .main-view {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px; /* adjust padding */
+        font-family: 'Arial', sans-serif;
+    }
+
+    .main-view .mbmv-content-wrapper {
+        max-width: 400px;
+        width: 348px;
+    }
+
+    /* styling for first line */
+    .main-view .main-view-heading {
+        font-family: 'Caveat', cursive;
+        font-size: 30px;
+        color: rgba(232, 99, 94, 1);
+        font-weight: normal;
+        margin-bottom: 10px;
+
+
+    }
+    /* styling for first line image */
+    .main-view .main-view-heading img {
+        height: 20px;
+        width: auto;
+        position: relative;
+        top: -20px;
+    }
+
+    /* styling for sub-heading  */
+    .main-view .sub-heading {
+        font-family: 'Caudex', serif;
+        font-size: 48px;
+        font-weight: bold;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+
+    /* styling for background image for the word "Business" */
+    .main-view .sub-heading span {
+        background: url('/mobile_view_agm_website_manufacturing_main_block/static/src/img/bg_brush.png') no-repeat center center;
+        background-size: contain;
+        padding: 0 10px;
+        font-weight: bold;
+    }
+
+     /* styling for Underline image for the word "Unify" */
+    .main-view .sub-heading .unify-bg{
+        background: url('/mobile_view_agm_website_manufacturing_main_block/static/src/img/Ink_Brush.png') no-repeat center center;
+        background-size: contain;
+        background-position: center 52px;
+        padding: 0 10px;
+        font-weight: bold;
+
+    }
+
+    /* styling for button container */
+    .main-view .cta-buttons {
+        font-family: 'Caveat Brush', cursive;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    /* styling for button container */
+    .main-view .cta-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px; /* Add spacing between buttons */
+    }
+
+    /* styling for button */
+    .main-view .cta-button {
+        display: block;
+        width: 80%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    /* styling for try-now button */
+    .main-view .cta-button.try-now {
+        background-color: rgba(232, 99, 94, 1);
+        color: #FFFFFF;
+        text-align: center;
+        padding: 13px 10px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 16px;
+        width: 60%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+
+    /* styling for try-now button image */
+    .main-view .cta-button.try-now img{
+            height: 13px;
+            width: auto;
+            position: relative;
+            top: 0;
+            left: 5px;
+    }
+
+    /* styling for schedule-demo button */
+    .main-view .cta-button.schedule-demo {
+        background-color: transparent;
+        color: rgba(232, 99, 94, 1);
+        text-align: center;
+        padding: 12px 10px;
+        border: 2px solid rgba(232, 99, 94, 1);
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 16px;
+        width: 50%;
+        max-width: 250px;
+        margin: 0 auto; /* Center the button */
+    }
+
+    /* styling for schedule-demo button img */
+    .main-view .cta-button.schedule-demo img{
+        height: 18px;
+        width: auto;
+        position: relative;
+        top: -3px;
+        left: 5px;
+    }
+
+
+     @media (max-width: 325px){
+         .main-view .sub-heading {
+            font-family: 'Caudex', serif;
+            font-size: 44px;
+            font-weight: bold;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+     }
+
+
+}
+
